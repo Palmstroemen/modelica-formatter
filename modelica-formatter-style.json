@@ -1,0 +1,85 @@
+{
+  "name": "MyModels Modelica Style",
+  "version": "0.1",
+  "goals": [
+    "readability",
+    "fast visual diffing",
+    "stable post-OMEdit normalization"
+  ],
+  "columns": {
+    "align_operator_column": 40,
+    "closing_paren_column": 60,
+    "annotation_column": 62
+  },
+  "spacing": {
+    "lhs_alignment": {
+      "mode": "right",
+      "spaces_before_equals": 2
+    },
+    "equals": {
+      "before": 2,
+      "after": 2
+    },
+    "comma": {
+      "before": 2,
+      "after": 2
+    }
+  },
+  "line_breaks": {
+    "semicolon_split_top_level": true,
+    "named_argument_lists": {
+      "break_after_each_comma": true,
+      "align_equals_inside_calls": true
+    },
+    "connect_calls": {
+      "prefer_single_line": true,
+      "align_comma_column": true
+    },
+    "matrix_and_array_literals": {
+      "aggressive_wrapping": false,
+      "insert_blank_line_after_semicolon": false
+    }
+  },
+  "blank_lines": {
+    "after_statement_semicolon": 1,
+    "exceptions": [
+      "matrix_literals",
+      "array_literals"
+    ]
+  },
+  "long_equations": {
+    "no_left_shift": true,
+    "max_line_length": 120,
+    "rewrite_expressions_automatically": false,
+    "overflow_mode_when_lhs_exceeds_align_column": true,
+    "preferred_breakpoint_priority": [
+      "equals",
+      "comma",
+      "rhs_add_sub",
+      "rhs_mul_div",
+      "function_argument_comma"
+    ],
+    "break_at_equals_first": true,
+    "keep_full_lhs_above_equals_when_possible": true,
+    "allow_equals_on_own_line_in_extreme_case": true,
+    "never_break_inside_identifier": true,
+    "allow_lhs_breakpoints": [
+      "."
+    ]
+  },
+  "annotation_formatting": {
+    "position_annotation_keyword": true,
+    "deep_reformat": false
+  },
+  "scope_v0_1": {
+    "include": [
+      "component_declarations",
+      "named_parameter_lists",
+      "paren_and_annotation_positioning"
+    ],
+    "exclude": [
+      "semantic_transformations",
+      "deep_annotation_restructure"
+    ]
+  }
+}
